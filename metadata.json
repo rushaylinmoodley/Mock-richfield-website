@@ -1,0 +1,6 @@
+{
+  "name": "Richfield Graduate Institute of Technology",
+  "description": "World-class university portal for Richfield featuring programme search, interactive campus tours, online application portal, fee calculator, and student portal preview.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
